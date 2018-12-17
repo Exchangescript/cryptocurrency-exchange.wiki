@@ -54,3 +54,5 @@ Có hơn 20 dự án trên sàn giao dịch, Exchange Script tự tin mang đế
 Với các dự án trước đây của chúng tôi, chúng tôi tự tin về các yêu cầu khắt khe nhất của khách hàng. Các lập trình viên Exchange Script của chúng tôi đã làm các dự án giống như  sàn như: Remitano, Santienao, Binance, Bittrex …Kinh nghiệm thu được từ các dự án này đã cho chúng tôi kiến ​​thức, sự hiểu biết. Bạn hoàn toàn an toàn khi nói đến Exchange Script vì chúng tôi luôn tư vấn và đưa ra giải pháp và lời khuyên tốt nhất cho dự án của bạn.
 
 Nhóm Exchange Script rất thành thạo về Blockchain, tiền điện tử và cân bằng tải trong các hệ thống lớn có thể đẩy nhanh tốc độ phát triển ứng dụng cho bạn. Với điều này, bất kỳ doanh nghiệp nào cũng có thể triển khai một nền tảng giao dịch tiền điện tử hiệu quả cao mà không gặp khó khăn trong việc hiểu các khía cạnh kỹ thuật.
+
+Nguồn:https://exchangescript.com/vi/code-san-giao-dich-tien-ao-bitcoin-eth-xrp-ltc/
