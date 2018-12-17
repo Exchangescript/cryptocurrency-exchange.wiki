@@ -1,10 +1,14 @@
 
 Thị trường tiền ảo đang trải qua những cơn sóng gió, giá trị của hầu hết các đồng coin đang giảm sâu, tuy nhiên điều này không làm giảm đi sức hấp dẫn của nền tảng phát triển dịch vụ. Theo Exchange Script, một trong số các xu hướng sàn phổ biến nhất là phát triển các sàn giao dịch.
+
 ![Code sàn giao dịch tiền ảo Bitcoin, ETH, XRP, LTC](https://exchangescript.com/wp-content/uploads/2018/12/exchange-script-code-1.jpg)
 ## Giới thiệu sàn giao dịch tiền ảo
+
 Sàn giao dịch tiền ảo là một trang web nơi bạn có thể mua, bán và giao dịch các loại tiền ảo khác nhau. Đối với các nhà giao dịch chuyên nghiệp, sàn sẽ phải hỗ trợ các công cụ giúp họ dự đoán xu hướng thị trường, mua hoặc bán tiền ảo từ sàn.
 Sàn giao dịch là một nơi trung gian giữa người mua và người bán. Do đó, sàn sẽ thu phí mua, bán hoặc rút tiền. Gil Luria, một nhà phân tích tài chính cho biết “Tiền ảo phát triển và người dùng có một phương tiện thanh toán thuận tiện hơn”. Nhưng các sàn giao dịch là những người hưởng lợi lớn nhất, với hàng tỷ đô la phí giao dịch mỗi năm. Đây cũng là một lĩnh vực quan tâm. ”
+
 ## Code sàn giao dịch tiền ảo do Exchange Script phát triển
+
 + Code sử dụng: HTML5, CSS3, Angularjs đảm bảo code khi vận hành bảo mật, chạy nhanh, mượt mà, ổn định và dễ dùng.
 
 + Sử dụng ngôn ngữ lập trình C# – một trong ngữ ngôn ngữ lập trình bảo mật do Microsoft phát triển.
@@ -47,6 +51,7 @@ Sàn giao dịch là một nơi trung gian giữa người mua và người bán
 
 + Chương Trình Phần Thưởng Giới Thiệu
 ## Công ty phát triển sàn giao dịch tiền ảo, web mua bán tiền ảo nhanh chóng, bảo mật, uy tín.
+
 Exchange Script là một trang web hàng đầu cung cấp dịch vụ để phát triển sàn giao dịch tiền ảo, sàn giao dịch tiền fiat an toàn và bảo mật. Đến với Exchange Script, bạn sẽ được làm việc với những lập trình viên trẻ tuổi, nhiệt tình, luôn cập nhật kiến ​​thức, công nghệ tốt nhất và mới nhất.
 
 Có hơn 20 dự án trên sàn giao dịch, Exchange Script tự tin mang đến cho bạn những sản phẩm tốt nhất, nhanh nhất, chuyên nghiệp nhất và an toàn nhất.
