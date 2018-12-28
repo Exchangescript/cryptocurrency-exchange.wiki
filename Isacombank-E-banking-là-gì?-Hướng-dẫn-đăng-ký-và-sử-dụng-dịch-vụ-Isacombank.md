@@ -1,5 +1,5 @@
 ## Isacombank E-banking là gì?
-Isacombank hay sacombank ebanking, e-sacombank là dịch vụ Internet Banking của ngân hàng Sacombank có địa chỉ website https://www.isacombank.com.vn . Và đây cũng là ngân hàng duy nhất cho phép khách hàng chuyển tiền cho người thân rút tiền ở các cây ATM thông qua điện thoại thông minh.
+Isacombank hay sacombank ebanking, e-sacombank là dịch vụ Internet Banking của ngân hàng Sacombank có địa chỉ website isacombank.com.vn . Và đây cũng là ngân hàng duy nhất cho phép khách hàng chuyển tiền cho người thân rút tiền ở các cây ATM thông qua điện thoại thông minh.
 
 ![Isacombank](https://imgur.com/a/3THHZ1I)
 
@@ -41,7 +41,7 @@ Hiện tại, Sacombank chỉ hỗ trợ cách đăng ký Internet Banking trự
 
 ## Cách sử dụng một số tính năng cơ bản Sacombank Internet Banking
 
-Khi bạn đăng ký thành công dịch vụ Sacombank Internet Banking, ngân hàng sẽ cấp cho bạn một tên đăng nhập và mật khẩu. Sau đó bạn sẽ vào website dịch vụ của Sacombank  tại địa chỉ: https://www.isacombank.com.vn và đăng nhập bằng tài khoản đã được cấp sau khi đăng ký.
+Khi bạn đăng ký thành công dịch vụ Sacombank Internet Banking, ngân hàng sẽ cấp cho bạn một tên đăng nhập và mật khẩu. Sau đó bạn sẽ vào website dịch vụ của Sacombank  tại địa chỉ: isacombank.com.vn và đăng nhập bằng tài khoản đã được cấp sau khi đăng ký.
 
 ## Hướng dẫn đăng nhập sử dụng dịch vụ Isacombank cho người mới
 
@@ -215,3 +215,5 @@ Sau đó, bạn điền thông tin và xác nhận việc gửi trước khi nh�
 
 ## Lời kết:
 Trên đây là bài viết “Isacombank E-banking là gì? Hướng dẫn đăng ký và sử dụng dịch vụ Isacombank E-banking”  hy vọng sẽ mang đến cho bạn những kiến thức về hệ thống dịch vụ của Isacombank.
+
+Xem thêm: https://exchangescript.com/vi/isacombank-e-banking-la-gi/
